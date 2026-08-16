@@ -1,0 +1,13 @@
+short_name,age,height_cm,weight_kg,overall,potential,wage_eur,pace,shooting,passing,dribbling,defending,physic,player_positions,preferred_foot,work_rate,value_eur
+Player A,24,180,75,82,86,65000,84,78,80,85,45,72,"ST, LW",Right,High/Medium,42000000
+Player B,28,185,80,84,84,72000,70,82,76,78,61,80,CB,Right,Medium/High,36000000
+Player C,21,176,68,76,87,22000,90,70,72,82,35,64,"RW, RM",Left,High/Medium,18000000
+Player D,31,188,83,81,81,50000,60,75,84,73,78,79,CM,Right,Medium/Medium,22000000
+Player E,26,182,77,79,82,38000,74,68,81,80,70,75,"CAM, CM",Left,High/Low,25000000
+Player F,23,178,72,75,83,18000,86,72,69,79,40,66,"LW, ST",Right,High/Medium,14000000
+Player G,29,190,86,80,80,42000,58,55,66,62,84,85,CB,Right,Low/High,19000000
+Player H,20,174,65,72,86,12000,91,67,70,81,32,60,"RM, RW",Left,High/Medium,11000000
+Player I,27,183,79,78,79,30000,,74,77,76,65,77,CDM,Right,Medium/High,16000000
+Player J,25,181,76,77,80,26000,79,,75,78,55,71,"ST, CF",Right,High/Medium,15000000
+Invalid Value,22,179,73,73,81,10000,82,65,68,76,38,63,LM,Left,Medium/Medium,0
+Goalkeeper,30,192,88,83,83,48000,,,,,,,GK,Right,Medium/Medium,21000000

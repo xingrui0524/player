@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "football-player-value-prediction"
+version = "1.0.0"
+description = "FIFA 22 football player market value prediction experiment"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24,<3",
+  "pandas>=2.0,<3",
+  "scikit-learn>=1.3,<2",
+  "matplotlib>=3.7,<4",
+  "joblib>=1.3,<2",
+]
+
+[project.optional-dependencies]
+xgboost = ["xgboost>=2.0,<4"]
+test = ["pytest>=8.0,<9", "pytest-html>=4.1,<5"]
+
+[tool.setuptools]
+py-modules = [
+  "analysis",
+  "config",
+  "data_loader",
+  "evaluate",
+  "main",
+  "models",
+  "predict_player",
+  "preprocessing",
+  "train",
+  "utils",
+  "visualize",
+]

@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest>=8.0,<9
+pytest-html>=4.1,<5
+build>=1.2,<2
